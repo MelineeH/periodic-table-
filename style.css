@@ -1,0 +1,307 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+   height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-family: sans-serif;
+}
+
+.table {
+    height: 95%;
+    aspect-ratio: 46 / 27;
+}
+
+.main {
+    border: 1px solid #000;
+    aspect-ratio: 46 / 21;
+    display: grid;
+    grid-template-columns: 1fr repeat(11,2fr);
+    grid-template-rows: repeat(3, 1fr) repeat(9,2fr);
+    grid-template-areas: 
+    "tbn g1 addd addd addd addd addd g7 g8 g8 g8 g8"
+    "p1 e1 addd addd addd addd addd hyd exp exp exp e2"
+    "p1  e1 g2 g3 g4 g5 g6 hyd exp exp exp e2"
+    "p2  e3 e4 e5 e6 e7 e8 e9 exp exp exp e10"
+    "p3  e11 e12 e13 e14 e15 e16 e17 exp exp exp e18"
+    "p4  e19 e20 e21 e22 e23 e24 e25 e26 e27 e28 emp1"
+    "p4  e29 e30 e31 e32 e33 e34 e35 emp2 emp2 emp2 e36"
+    "p5  e37 e38 e39 e40 e41 e42 e43 e44 e45 e46 emp3"
+    "p5  e47 e48 e49 e50 e51 e52 e53 emp4 emp4 emp4 e54"
+    "p6  e55 e56 e57 e72 e73 e74 e75 e76 e77 e78 emp5"
+    "p6  e79 e80 e81 e82 e83 e84 e85 emp6 emp6 emp6 e86"
+    "p7  e87 e88 e89 e104 e105 e106 e107 e108 e109 e110 emp7"
+} 
+
+.e1 { grid-area: e1; }
+.e2 { grid-area: e2; }
+.e3 { grid-area: e3; }
+.e4 { grid-area: e4; }
+.e5 { grid-area: e5; }
+.e6 { grid-area: e6; }
+.e7 { grid-area: e7; }
+.e8 { grid-area: e8; }
+.e9 { grid-area: e9; }
+.e10 { grid-area: e10; }
+.e11 { grid-area: e11; }
+.e12 { grid-area: e12; }
+.e13 { grid-area: e13; }
+.e14 { grid-area: e14; }
+.e15 { grid-area: e15; }
+.e16 { grid-area: e16; }
+.e17 { grid-area: e17; }
+.e18 { grid-area: e18; }
+.e19 { grid-area: e19; }
+.e20 { grid-area: e20; }
+.e21 { grid-area: e21; }
+.e22 { grid-area: e22; }
+.e23 { grid-area: e23; }
+.e24 { grid-area: e24; }
+.e25 { grid-area: e25; }
+.e26 { grid-area: e26; }
+.e27 { grid-area: e27; }
+.e28 { grid-area: e28; }
+.e29 { grid-area: e29; }
+.e30 { grid-area: e30; }
+.e31 { grid-area: e31; }
+.e32 { grid-area: e32; }
+.e33 { grid-area: e33; }
+.e34 { grid-area: e34; }
+.e35 { grid-area: e35; }
+.e36 { grid-area: e36; }
+.e37 { grid-area: e37; }
+.e38 { grid-area: e38; }
+.e39 { grid-area: e39; }
+.e40 { grid-area: e40; }
+.e41 { grid-area: e41; }
+.e42 { grid-area: e42; }
+.e43 { grid-area: e43; }
+.e44 { grid-area: e44; }
+.e45 { grid-area: e45; }
+.e46 { grid-area: e46; }
+.e47 { grid-area: e47; }
+.e48 { grid-area: e48; }
+.e49 { grid-area: e49; }
+.e50 { grid-area: e50; }
+.e51 { grid-area: e51; }
+.e52 { grid-area: e52; }
+.e53 { grid-area: e53; }
+.e54 { grid-area: e54; }
+.e55 { grid-area: e55; }
+.e56 { grid-area: e56; }
+.e57 { grid-area: e57; }
+
+.e72 { grid-area: e72; }
+.e73 { grid-area: e73; }
+.e74 { grid-area: e74; }
+.e75 { grid-area: e75; }
+.e76 { grid-area: e76; }
+.e77 { grid-area: e77; }
+.e78 { grid-area: e78; }
+.e79 { grid-area: e79; }
+.e80 { grid-area: e80; }
+.e81 { grid-area: e81; }
+.e82 { grid-area: e82; }
+.e83 { grid-area: e83; }
+.e84 { grid-area: e84; }
+.e85 { grid-area: e85; }
+.e86 { grid-area: e86; }
+.e87 { grid-area: e87; }
+.e88 { grid-area: e88; }
+.e89 { grid-area: e89; }
+
+.e104 { grid-area: e104; }
+.e105 { grid-area: e105; }
+.e106 { grid-area: e106; }
+.e107 { grid-area: e107; }
+.e108 { grid-area: e108; }
+.e109 { grid-area: e109; }
+.e110 { grid-area: e110; }
+
+
+.p1 {
+    grid-area: p1;
+}
+.p2 {
+    grid-area: p2;
+}
+.p3 {
+    grid-area: p3;
+}
+.p4 {
+    grid-area: p4;
+}
+.p5 {
+    grid-area: p5;
+}
+.p6 {
+    grid-area: p6;
+}
+.p7 {
+    grid-area: p7;
+}
+.g1 {
+    grid-area: g1;
+}
+.g2 {
+    grid-area: g2;
+}
+.g3 {
+    grid-area: g3;
+}
+.g4 {
+    grid-area: g4;
+}
+.g5 {
+    grid-area: g5;
+}
+.g6 {
+    grid-area: g6;
+}
+.g7 {
+    grid-area: g7;
+}
+.g8 {
+    grid-area: g8;
+}
+.hydro {
+    grid-area: hyd;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    color: #f00;
+    font-size: 24px;
+    font-weight: 700;
+}
+.add {
+    grid-area: addd;
+}
+.table_name {
+    grid-area: tbn;
+}
+.explain {
+    grid-area: exp;
+}
+
+.sec {
+    aspect-ratio: 46 / 6;
+    display: grid;
+}
+.sec_group {
+    display: grid;
+    grid-template-columns: repeat(14, 1fr);
+    
+}
+ 
+.element {
+    padding: 5px;
+    display: grid;
+    grid-template-columns: 1fr repeat(2, 2fr);
+    grid-template-rows: repeat(3, 1fr);
+    font-size: 12px;
+    align-items: center;
+}
+.left {
+    grid-template-areas: 
+    "letter . number"
+    "letter mass mass"
+    "name name eb";
+}
+.right {
+    grid-template-areas: 
+    "number . letter"
+    "mass mass letter"
+    "eb name name";
+}
+.right > .name {
+    justify-self: end;
+}
+.right > .mass {
+    justify-self: start;
+}
+.right > .number {
+    justify-self: start;
+}
+.right > .eb {
+    justify-self: start;
+}
+.right > .letter {
+    justify-self: end;
+}
+.name {
+    grid-area: name;
+    justify-self: start;
+}
+.mass {
+    grid-area: mass;
+    justify-self: end;
+}
+.eb {
+    grid-area: eb;
+    justify-self: end;
+
+}
+.letter {
+    grid-area: letter;
+    font-size: 24px;
+    font-weight: 700;
+    place-content: center;
+    justify-self: start;
+} 
+.number {
+    grid-area: number;
+    justify-self: end;
+}
+.s > .letter {
+    color: #f00;
+}
+.p > .letter {
+    color: #f80;
+}
+.d > .letter {
+    color: #00f;
+}
+.f > .letter {
+    color: #000;
+}
+.period, .group, .table_name {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.add {
+    display: flex;
+    flex-wrap: wrap;
+}
+.add_item {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+    font-size: 14px;
+}
+.add_color {
+    background-color: var(--color);
+    width: 2em;
+    aspect-ratio: 3 / 1;
+}
+
+.emp1 { grid-area: emp1; }
+.emp2 { grid-area: emp2; }
+.emp3 { grid-area: emp3; }
+.emp4 { grid-area: emp4; }
+.emp5 { grid-area: emp5; }
+.emp6 { grid-area: emp6; }
+.emp7 { grid-area: emp7; }
+
+.main > * {
+    border: 1px solid #000;
+}
+.sec > *, .sec_group > * {
+    border: 1px solid #000;
+}
